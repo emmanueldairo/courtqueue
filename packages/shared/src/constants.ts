@@ -1,0 +1,9 @@
+export const QR_TTL_SECONDS = 300;           // 5 minutes
+export const CHECKIN_WINDOW_SECONDS = 300;   // 5 minutes
+export const COOLDOWN_SECONDS = 1800;        // 30 minutes
+export const SESSION_TOKEN_TTL_SECONDS = 300;
+export const MAX_NO_SHOWS_24H = 2;
+export const RATE_LIMIT_OTP_WINDOW_SECONDS = 60;
+export const RATE_LIMIT_OTP_MAX = 5;
+export const DEFAULT_MAX_QUEUE_SIZE = 8;
+export const DEFAULT_MAX_SESSION_SECONDS = 3600; // 1 hour

@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "Bash(npx turbo *)",
+      "Bash(npm --version)",
+      "Bash(npx create-expo-app@latest mobile --template blank-typescript)",
+      "Bash(npm install *)",
+      "Bash(npx tsx *)",
+      "Bash(npx tsc *)",
+      "Bash(DATABASE_URL=postgresql://courtqueue:courtqueue@localhost:5432/courtqueue npx drizzle-kit *)",
+      "Read(//Applications/Android Studio.app/Contents/**)",
+      "Read(//Applications/Android Studio.app/**)",
+      "Bash(brew install *)",
+      "Read(//usr/local/share/android-commandlinetools/**)",
+      "Read(//usr/local/**)",
+      "Bash(PGPASSWORD=courtqueue psql *)",
+      "Bash(docker exec courtqueue_postgres *)",
+      "Bash(curl -s http://localhost:8081/status)",
+      "Bash(docker exec *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
